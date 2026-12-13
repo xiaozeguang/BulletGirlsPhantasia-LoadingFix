@@ -15,10 +15,6 @@ Benchmark on MISSION 62 with my computer(r9-8945HX, RTX 5070Ti laptop):
 - No modification to game assets.
 - No additional launch options required.
 
-## Download
-
-Download the patch from the Releases section.
-
 ## Installation
 
 Download the ZIP archive below.
