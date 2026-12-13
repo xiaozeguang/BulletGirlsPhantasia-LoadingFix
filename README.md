@@ -19,6 +19,15 @@ Benchmark on MISSION 62 with my computer(r9-8945HX, RTX 5070Ti laptop):
 
 Download the patch from the Releases section.
 
+## Installation
+
+Download the ZIP archive below.
+Close the game.
+Extract all files into the game directory alongside game.exe.
+Run Install.cmd.
+Launch the game through Steam.
+To uninstall, run Uninstall.cmd.
+
 ## Uninstallation
 
 Restore your original game.exe or verify the integrity of game files through Steam.
