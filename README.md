@@ -27,6 +27,6 @@ Restore your original game.exe or verify the integrity of game files through Ste
 
 Not all missions have been tested. If you encounter a bug, you can send an issue.
 
-This project was developed chatgpt astra 6.3.
+This project was developed by chatgpt astra 6.3.
 
 Enjoy the game!
