@@ -1,0 +1,59 @@
+second 2026-12-13 10:18:51.726454 samples 1430 last stage -1
+ Mission 68.194 to 10
+ preparation       0.871s   52 ticks  121 reads   16490748 B   15.73 MiB
+ state 15          3.100s  187 ticks  761 reads  128318776 B  122.37 MiB
+ states 16-19      0.804s   47 ticks  217 reads   41450744 B   39.53 MiB
+ states 20-21      3.649s  220 ticks  169 reads   14070328 B   13.42 MiB
+   observed entries into 20 90
+   final no-read interval 2.799s
+ state 22          0.032s    2 ticks    0 reads          0 B    0.00 MiB
+ before state 10   8.456s  508 ticks 1268 reads  200330596 B  191.05 MiB
+ state 10         25.828s 1549 ticks   54 reads    1213096 B    1.16 MiB
+ to battle [28]   34.298s 2058 ticks 1322 reads  201543692 B  192.21 MiB
+fast1 2026-12-13 10:24:11.482303 samples 1515 last stage -1
+ Mission 36.547 to 10
+ preparation       0.876s   52 ticks  105 reads   16489028 B   15.73 MiB
+ state 15          3.187s  191 ticks  753 reads  128317916 B  122.37 MiB
+ states 16-19      0.793s   48 ticks  209 reads   41449884 B   39.53 MiB
+ states 20-21      1.022s   61 ticks  169 reads   14070328 B   13.42 MiB
+   observed entries into 20 11
+   final no-read interval 0.159s
+ state 22          0.031s    2 ticks    0 reads          0 B    0.00 MiB
+ before state 10   5.909s  354 ticks 1236 reads  200327156 B  191.05 MiB
+ state 10         25.920s 1556 ticks  134 reads    1221696 B    1.17 MiB
+ to battle [28]   31.862s 1911 ticks 1370 reads  201548852 B  192.21 MiB
+ Mission 127.45 to 10
+ preparation       0.867s   52 ticks  105 reads   16489028 B   15.73 MiB
+ state 15          3.120s  187 ticks  753 reads  128317916 B  122.37 MiB
+ states 16-19      0.797s   48 ticks  209 reads   41449884 B   39.53 MiB
+ states 20-21      1.014s   61 ticks  169 reads   14070328 B   13.42 MiB
+   observed entries into 20 11
+   final no-read interval 0.146s
+ state 22          0.031s    2 ticks    0 reads          0 B    0.00 MiB
+ before state 10   5.829s  350 ticks 1236 reads  200327156 B  191.05 MiB
+ state 10         26.044s 1562 ticks   94 reads    1217396 B    1.16 MiB
+ to battle [28]   31.891s 1913 ticks 1330 reads  201544552 B  192.21 MiB
+fast2 2026-12-13 10:27:39.747863 samples 1330 last stage -1
+ Mission 31.604 to 10
+ preparation       0.879s   53 ticks  105 reads   16489028 B   15.73 MiB
+ state 15          3.118s  187 ticks  753 reads  128317916 B  122.37 MiB
+ states 16-19      0.790s   46 ticks  209 reads   41449884 B   39.53 MiB
+ states 20-21      1.016s   62 ticks  169 reads   14070328 B   13.42 MiB
+   observed entries into 20 11
+   final no-read interval 0.153s
+ state 22          0.031s    2 ticks    0 reads          0 B    0.00 MiB
+ before state 10   5.834s  350 ticks 1236 reads  200327156 B  191.05 MiB
+ state 10          1.585s   95 ticks   46 reads    1212236 B    1.16 MiB
+ to battle [28]    7.432s  446 ticks 1282 reads  201539392 B  192.20 MiB
+fast3 2026-12-13 10:33:38.356545 samples 781 last stage 28
+ Mission 32.999 to 10
+ preparation       0.874s   53 ticks  105 reads   16489028 B   15.73 MiB
+ state 15          2.937s  176 ticks  753 reads  128317916 B  122.37 MiB
+ states 16-19      0.762s   46 ticks  209 reads   41449884 B   39.53 MiB
+ states 20-21      1.030s   61 ticks  169 reads   14070328 B   13.42 MiB
+   observed entries into 20 11
+   final no-read interval 0.161s
+ state 22          0.031s    2 ticks    0 reads          0 B    0.00 MiB
+ before state 10   5.633s  338 ticks 1236 reads  200327156 B  191.05 MiB
+ state 10          1.243s   75 ticks   46 reads    1212236 B    1.16 MiB
+ to battle [28]    6.890s  414 ticks 1282 reads  201539392 B  192.20 MiB

@@ -1,0 +1,3 @@
+Source and documentation extracted from the original work archive. No game executables, DLLs, compiled files, vendored libraries, or raw sampling logs are included. Original source files are unchanged.
+
+This is a developer source archive, NOT an end-user installer. Some scripts contain hard-coded local Windows paths (particularly look.py, switch.py, stages.py, index_cpk.py and profile.cpp). They need adjustment before use on another PC. The build chain requires a legitimately obtained matching stock executable and intermediate outputs, Python, capstone and pefile. Verification scripts may need Windows and game assets. See outputs for the existing benchmark reports. The source has not been rebuilt or runtime-tested during extraction.
